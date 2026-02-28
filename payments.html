@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Payments - MediCare Hospital</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="./style.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+</head>
+<body class="light-theme">
+
+<!-- Navbar -->
+<nav class="navbar">
+    <div class="nav-container">
+        <div class="nav-logo">
+            <i class="fas fa-heartbeat"></i>
+            <span>Mashkai</span>
+        </div>
+
+        <ul class="nav-menu">
+            <li><a href="./index.html" class="nav-link"><i class="fas fa-home"></i> Home</a></li>
+            <li><a href="./appointments.html" class="nav-link"><i class="fas fa-calendar-check"></i> Appointments</a></li>
+            <li><a href="./doctors.html" class="nav-link"><i class="fas fa-user-md"></i> Doctors</a></li>
+            <li><a href="./patients.html" class="nav-link"><i class="fas fa-users"></i> Patients</a></li>
+            <li><a href="./payments.html" class="nav-link"><i class="fas fa-credit-card"></i> Payments</a></li>
+            <li><a href="./register.html" class="nav-link"><i class="fas fa-user-plus"></i> Register</a></li>
+            <li><a href="./login.html" class="nav-link"><i class="fas fa-sign-in-alt"></i> Login</a></li>
+        </ul>
+
+        <div class="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </div>
+</nav>
+
+<section class="section" style="margin-top:120px;">
+    <div class="container">
+
+        <div class="section-header">
+            <h2>Billing & Payments</h2>
+            <p>Manage hospital payments and transaction records</p>
+        </div>
+
+        <!-- Summary Cards -->
+        <div class="payment-summary">
+            <div class="summary-card">
+                <i class="fas fa-wallet"></i>
+                <h3>$45,200</h3>
+                <p>Total Revenue</p>
+            </div>
+
+            <div class="summary-card">
+                <i class="fas fa-clock"></i>
+                <h3>$3,500</h3>
+                <p>Pending Payments</p>
+            </div>
+
+            <div class="summary-card">
+                <i class="fas fa-check-circle"></i>
+                <h3>320</h3>
+                <p>Completed Transactions</p>
+            </div>
+        </div>
+
+        <!-- Payment Form -->
+        <div class="payment-form-section">
+            <h3>New Payment</h3>
+
+            <form class="payment-form">
+                <div class="form-row">
+                    <div class="form-group">
+                        <label>Patient ID</label>
+                        <input type="text" placeholder="Enter Patient ID" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Amount ($)</label>
+                        <input type="number" placeholder="Enter Amount" required>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label>Payment Method</label>
+                    <select required>
+                        <option>Credit Card</option>
+                        <option>Debit Card</option>
+                        <option>Bank Transfer</option>
+                        <option>Cash</option>
+                    </select>
+                </div>
+
+                <button class="btn btn-success full-width">
+                    <i class="fas fa-credit-card"></i> Process Payment
+                </button>
+            </form>
+        </div>
+
+        <!-- Payment History -->
+        <div class="table-wrapper" style="margin-top:50px;">
+            <h3>Payment History</h3>
+
+            <table class="payment-table">
+                <thead>
+                    <tr>
+                        <th>Transaction ID</th>
+                        <th>Patient</th>
+                        <th>Amount</th>
+                        <th>Method</th>
+                        <th>Status</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <td>T001</td>
+                        <td>Ali Khan</td>
+                        <td>$500</td>
+                        <td>Card</td>
+                        <td class="status-paid">Paid</td>
+                    </tr>
+
+                    <tr>
+                        <td>T002</td>
+                        <td>Ahmed Raza</td>
+                        <td>$1200</td>
+                        <td>Bank</td>
+                        <td class="status-pending">Pending</td>
+                    </tr>
+
+                    <tr>
+                        <td>T003</td>
+                        <td>Sarah Ahmed</td>
+                        <td>$300</td>
+                        <td>Cash</td>
+                        <td class="status-failed">Failed</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+    </div>
+</section>
+
+<script src="./js/main.js"></script>
+</body>
+</html>

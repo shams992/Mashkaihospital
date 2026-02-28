@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MediCare Hospital - Complete Healthcare Solution</title>
+    <link rel="stylesheet" href="./style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body class="light-theme">
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <i class="fas fa-heartbeat"></i>
+                <span>Mashkai</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="./index.html" class="nav-link"><i class="fas fa-home"></i> Home</a></li>
+                <li><a href="#reception" class="nav-link"><i class="fas fa-user-check"></i> Reception</a></li>
+                <li><a href="./appointments.html" class="nav-link"><i class="fas fa-calendar-check"></i> Appointments</a></li>
+                <li><a href="./doctors.html" class="nav-link"><i class="fas fa-user-md"></i> Doctors</a></li>
+                <li><a href="./patients.html" class="nav-link"><i class="fas fa-users"></i> Patients</a></li>
+                <li><a href="#pharmacy" class="nav-link"><i class="fas fa-pills"></i> Pharmacy</a></li>
+                <li><a href="./payments.html" class="nav-link"><i class="fas fa-credit-card"></i> Payments</a></li>
+                <li><a href="./register.html" class="nav-link"><i class="fas fa-user-plus"></i> Register</a></li>
+                <li><a href="./login.html" class="nav-link"><i class="fas fa-sign-in-alt"></i> Login</a></li>
+            </ul>
+            <div class="theme-toggle">
+                <i class="fas fa-sun"></i>
+            </div>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title animate-slide-up">Welcome to Mashkai Hospital</h1>
+            <p class="hero-subtitle animate-slide-up delay-1">Your trusted healthcare partner providing comprehensive medical services 24/7</p>
+            <div class="hero-buttons animate-slide-up delay-2">
+                <a href="#appointments" class="btn btn-primary">Book Appointment <i class="fas fa-calendar"></i></a>
+                <a href="pages/register.html" class="btn btn-secondary">Get Started <i class="fas fa-user-plus"></i></a>
+            </div>
+        </div>
+        <div class="hero-stats animate-slide-up delay-3">
+            <div class="stat-item">
+                <h3>5000+</h3>
+                <p>Happy Patients</p>
+            </div>
+            <div class="stat-item">
+                <h3>150+</h3>
+                <p>Expert Doctors</p>
+            </div>
+            <div class="stat-item">
+                <h3>24/7</h3>
+                <p>Emergency Service</p>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Reception Section -->
+    <section id="reception" class="section reception">
+        <div class="container">
+            <div class="section-header animate-fade-in">
+                <h2>Reception & Registration</h2>
+                <p>Quick and efficient patient registration and information desk</p>
+            </div>
+            <div class="reception-grid">
+                <div class="reception-card animate-slide-right">
+                    <i class="fas fa-user-check"></i>
+                    <h3>Patient Check-in</h3>
+                    <p>Fast registration process with digital queue management</p>
+                    <a href="#patients" class="btn btn-outline">Check-in Now</a>
+                </div>
+                <div class="reception-card animate-slide-up">
+                    <i class="fas fa-id-card"></i>
+                    <h3>Visitor Pass</h3>
+                    <p>Secure visitor management system with real-time tracking</p>
+                    <a href="./register.html" class="btn btn-outline">Get Pass</a>
+                </div>
+                <div class="reception-card animate-slide-left">
+                    <i class="fas fa-clock"></i>
+                    <h3>Queue Status</h3>
+                    <p>Live queue updates and estimated waiting time</p>
+                    <a href="#appointments" class="btn btn-outline">View Queue</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+    <!-- Appointments Section -->
+    <section id="appointments" class="section appointments">
+        <div class="container">
+            <div class="section-header animate-fade-in">
+                <h2>Appointment Booking</h2>
+                <p>Book your doctor appointments online instantly</p>
+            </div>
+            <div class="appointments-wrapper">
+                <div class="booking-form animate-slide-right">
+                    <form class="appointment-form">
+                        <div class="form-group">
+                            <label><i class="fas fa-user"></i> Patient Name</label>
+                            <input type="text" placeholder="Enter patient name" required>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label><i class="fas fa-calendar"></i> Date</label>
+                                <input type="date" required>
+                            </div>
+                            <div class="form-group">
+                                <label><i class="fas fa-clock"></i> Time</label>
+                                <select required>
+                                    <option>09:00 AM</option>
+                                    <option>10:00 AM</option>
+                                    <option>11:00 AM</option>
+                                    <option>02:00 PM</option>
+                                    <option>03:00 PM</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label><i class="fas fa-user-md"></i> Department</label>
+                            <select required>
+                                <option>Cardiology</option>
+                                <option>Neurology</option>
+                                <option>Orthopedics</option>
+                                <option>Pediatrics</option>
+                            </select>
+                        </div>
+                        <button type="submit" class="btn btn-primary full-width">
+                            Book Appointment <i class="fas fa-calendar-check"></i>
+                        </button>
+                    </form>
+                </div>
+                <div class="slots-display animate-slide-left">
+                    <h3>Available Slots Today</h3>
+                    <div class="slots-grid">
+                        <div class="slot-item available">
+                            <div class="slot-time">10:00 AM</div>
+                            <div class="slot-doctor">Dr. Sarah Baloch - Cardiology</div>
+                        </div>
+                        <div class="slot-item booked">
+                            <div class="slot-time">11:00 AM</div>
+                            <div class="slot-doctor">Dr. Hammad Baloch- Neurology</div>
+                        </div>
+                        <div class="slot-item available">
+                            <div class="slot-time">02:00 PM</div>
+                            <div class="slot-doctor">Dr. Nasir Baloch - Orthopedics</div>
+                        </div>
+                    </div>
+                </div>S
+            </div>
+        </div>
+    </section>
+
+    <!-- Doctors Section -->
+    <section id="doctors" class="section doctors">
+        <div class="container">
+            <div class="section-header animate-fade-in">
+                <h2>Our Expert Doctors</h2>
+                <p>Meet our team of highly qualified medical professionals</p>
+            </div>
+            <div class="doctors-grid">
+                <div class="doctor-card animate-slide-up">
+                    <div class="doctor-image">
+                        <i class="fas fa-user-md"></i>
+                    </div>
+                    <h3>Dr. Sarah Baloch</h3>
+                    <p>Cardiologist</p>
+                    <div class="doctor-rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <a href="pages/doctors.html" class="btn btn-outline">View Profile</a>
+                </div>
+                <div class="doctor-card animate-slide-up delay-1">
+                    <div class="doctor-image">
+                        <i class="fas fa-user-md"></i>
+                    </div>
+                    <h3>Dr. Hammad Baloch</h3>
+                    <p>Neurologist</p>
+                    <div class="doctor-rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="far fa-star"></i>
+                    </div>
+                    <a href="pages/doctors.html" class="btn btn-outline">View Profile</a>
+                </div>
+                <div class="doctor-card animate-slide-up delay-2">
+                    <div class="doctor-image">
+                        <i class="fas fa-user-md"></i>
+                    </div>
+                    <h3>Dr. Ali Baloch</h3>
+                    <p>Pediatrician</p>
+                    <div class="doctor-rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <a href="pages/doctors.html" class="btn btn-outline">View Profile</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Patients Section -->
+    <section id="patients" class="section patients">
+        <div class="container">
+            <div class="section-header animate-fade-in">
+                <h2>Patient Management</h2>
+                <p>Complete patient records and health information system</p>
+            </div>
+            <div class="patients-grid">
+                <div class="patient-card animate-slide-right">
+                    <i class="fas fa-file-medical"></i>
+                    <h3>Medical Records</h3>
+                    <p>Access complete medical history and test results</p>
+                    <a href="./login.html" class="btn btn-primary">View Records</a>
+                </div>
+                <div class="patient-card animate-slide-up">
+                    <i class="fas fa-chart-line"></i>
+                    <h3>Health Reports</h3>
+                    <p>Generate and download comprehensive health reports</p>
+                    <a href="./login.html" class="btn btn-primary">Generate Report</a>
+                </div>
+                <div class="patient-card animate-slide-left">
+                    <i class="fas fa-shield-alt"></i>
+                    <h3>Privacy Protected</h3>
+                    <p>Secure encrypted storage with HIPAA compliance</p>
+                    <a href="./login.html" class="btn btn-primary">Patient Portal</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pharmacy Section -->
+    <section id="pharmacy" class="section pharmacy">
+        <div class="container">
+            <div class="section-header animate-fade-in">
+                <h2>Medical Store & Pharmacy</h2>
+                <p>24/7 pharmacy services with online prescription management</p>
+            </div>
+            <div class="pharmacy-grid">
+                <div class="pharmacy-card animate-slide-right">
+                    <i class="fas fa-pills"></i>
+                    <h3>Prescription Upload</h3>
+                    <p>Upload prescriptions and get medicines delivered</p>
+                    <a href="./register.html" class="btn btn-primary">Order Now</a>
+                </div>
+                <div class="pharmacy-card animate-slide-up">
+                    <i class="fas fa-shopping-cart"></i>
+                    <h3>Medicine Catalog</h3>
+                    <p>Browse our complete medicine inventory</p>
+                    <a href="./medicine.html" class="btn btn-primary">View Catalog</a>
+                </div>
+                <div class="pharmacy-card animate-slide-left">
+                    <i class="fas fa-truck"></i>
+                    <h3>Home Delivery</h3>
+                    <p>Fast medicine delivery within 2 hours</p>
+                    <a href="pages/medicine.html" class="btn btn-primary">Schedule Delivery</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Payments Section -->
+    <section id="payments" class="section payments">
+        <div class="container">
+            <div class="section-header animate-fade-in">
+                <h2>Secure Payment System</h2>
+                <p>Multiple payment options with instant receipts</p>
+            </div>
+            <div class="payment-methods animate-slide-up">
+                <div class="payment-card">
+                    <i class="fab fa-cc-visa"></i>
+                    <h4>Credit/Debit Cards</h4>
+                </div>
+                <div class="payment-card">
+                    <i class="fab fa-paypal"></i>
+                    <h4>PayPal</h4>
+                </div>
+                <div class="payment-card">
+                    <i class="fas fa-mobile-alt"></i>
+                    <h4>Mobile Wallets</h4>
+                </div>
+                <div class="payment-card">
+                    <i class="fas fa-university"></i>
+                    <h4>Bank Transfer</h4>
+                </div>
+            </div>
+            <div class="payment-form-wrapper animate-slide-up delay-1">
+                <form class="quick-pay-form">
+                    <h3>Quick Payment</h3>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label>Amount</label>
+                            <input type="number" placeholder="$0.00" required>
+                        </div>
+                        <div class="form-group">
+                            <label>Patient ID</label>
+                            <input type="text" placeholder="Enter Patient ID" required>
+                        </div>
+                    </div>
+                    <button type="submit" class="btn btn-success full-width">
+                        Pay Now <i class="fas fa-credit-card"></i>
+                    </button>
+                </form>
+            </div>
+            <a href="pages/payments.html" class="btn btn-outline center-btn">Payment History</a>
+        </div>
+    </section>
+
+    <!-- Trusted Section -->
+    <section class="trusted-section">
+        <div class="container">
+            <div class="trusted-content animate-fade-in">
+                <h2>Trusted by Thousands</h2>
+                <div class="trusted-logos">
+                    <div class="logo-item"><i class="fas fa-award"></i></div>
+                    <div class="logo-item"><i class="fas fa-medal"></i></div>
+                    <div class="logo-item"><i class="fas fa-trophy"></i></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <i class="fas fa-heartbeat"></i>
+                        <span>Mashkai</span>
+                    </div>
+                    <p>Your trusted healthcare partner providing world-class medical services 24/7.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#appointments">Appointments</a></li>
+                        <li><a href="pages/doctors.html">Doctors</a></li>
+                        <li><a href="pages/patients.html">Patients</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact Info</h4>
+                    <ul>
+                        <li><i class="fas fa-phone"></i> +92222222222</li>
+                        <li><i class="fas fa-envelope"></i> info@mashkaihospital.com</li>
+                        <li><i class="fas fa-map-marker-alt"></i> Balochistan, Medical City</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Mashkai Hospital. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="./js/main.js"></script>
+    <script src="js/animations.js"></script>
+</body>
+</html>

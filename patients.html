@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Patients - MediCare Hospital</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="./style.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+</head>
+<body class="light-theme">
+
+<!-- Navbar -->
+<nav class="navbar">
+    <div class="nav-container">
+        <div class="nav-logo">
+            <i class="fas fa-heartbeat"></i>
+            <span>Mashkai</span>
+        </div>
+
+        <ul class="nav-menu">
+            <li><a href="./index.html" class="nav-link"><i class="fas fa-home"></i> Home</a></li>
+            <li><a href="./appointments.html" class="nav-link"><i class="fas fa-calendar-check"></i> Appointments</a></li>
+            <li><a href="./doctors.html" class="nav-link"><i class="fas fa-user-md"></i> Doctors</a></li>
+            <li><a href="./patients.html" class="nav-link"><i class="fas fa-users"></i> Patients</a></li>
+            <li><a href="./payments.html" class="nav-link"><i class="fas fa-credit-card"></i> Payments</a></li>
+            <li><a href="./register.html" class="nav-link"><i class="fas fa-user-plus"></i> Register</a></li>
+            <li><a href="./login.html" class="nav-link"><i class="fas fa-sign-in-alt"></i> Login</a></li>
+        </ul>
+
+        <div class="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </div>
+</nav>
+
+<section class="section" style="margin-top:120px;">
+    <div class="container">
+
+        <div class="section-header">
+            <h2>Patient Management</h2>
+            <p>Manage patient records and medical details</p>
+        </div>
+
+        <!-- Top Actions -->
+        <div class="patient-top-bar">
+            <div class="search-box">
+                <input type="text" placeholder="Search patient...">
+                <i class="fas fa-search"></i>
+            </div>
+
+            <button class="btn btn-primary">
+                <i class="fas fa-user-plus"></i> Add Patient
+            </button>
+        </div>
+
+        <!-- Patient Table -->
+        <div class="table-wrapper">
+            <table class="patient-table">
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Name</th>
+                        <th>Age</th>
+                        <th>Department</th>
+                        <th>Status</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <td>P001</td>
+                        <td>Ali Khan</td>
+                        <td>28</td>
+                        <td>Cardiology</td>
+                        <td class="status-admitted">Admitted</td>
+                        <td>
+                            <button class="btn btn-outline">View</button>
+                            <button class="btn btn-success">Edit</button>
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>P002</td>
+                        <td>Ahmed Raza</td>
+                        <td>35</td>
+                        <td>Neurology</td>
+                        <td class="status-discharged">Discharged</td>
+                        <td>
+                            <button class="btn btn-outline">View</button>
+                            <button class="btn btn-success">Edit</button>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+    </div>
+</section>
+
+<script src="./js/main.js"></script>
+</body>
+</html>

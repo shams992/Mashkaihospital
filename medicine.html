@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Medicine Store - MediCare Hospital</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="./style.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+</head>
+<body class="light-theme">
+
+<!-- Navbar -->
+<nav class="navbar">
+    <div class="nav-container">
+        <div class="nav-logo">
+            <i class="fas fa-heartbeat"></i>
+            <span>Mashkai</span>
+        </div>
+
+        <ul class="nav-menu">
+            <li><a href="./index.html" class="nav-link"><i class="fas fa-home"></i> Home</a></li>
+            <li><a href="./appointments.html" class="nav-link"><i class="fas fa-calendar-check"></i> Appointments</a></li>
+            <li><a href="./doctors.html" class="nav-link"><i class="fas fa-user-md"></i> Doctors</a></li>
+            <li><a href="./patients.html" class="nav-link"><i class="fas fa-users"></i> Patients</a></li>
+            <li><a href="./payments.html" class="nav-link"><i class="fas fa-credit-card"></i> Payments</a></li>
+            <li><a href="./medicine.html" class="nav-link"><i class="fas fa-pills"></i> Pharmacy</a></li>
+        </ul>
+
+        <div class="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </div>
+</nav>
+
+<section class="section" style="margin-top:120px;">
+    <div class="container">
+
+        <div class="section-header">
+            <h2>Medicine Store</h2>
+            <p>Browse and order medicines easily</p>
+        </div>
+
+        <!-- Search -->
+        <div class="medicine-search">
+            <input type="text" placeholder="Search medicine...">
+            <i class="fas fa-search"></i>
+        </div>
+
+        <!-- Medicine Grid -->
+        <div class="medicine-grid">
+
+            <div class="medicine-card">
+                <div class="medicine-icon">
+                    <i class="fas fa-capsules"></i>
+                </div>
+                <h3>Paracetamol</h3>
+                <p>Pain Relief Tablet</p>
+                <div class="medicine-price">$10</div>
+                <button class="btn btn-primary full-width">
+                    <i class="fas fa-cart-plus"></i> Add to Cart
+                </button>
+            </div>
+
+            <div class="medicine-card">
+                <div class="medicine-icon">
+                    <i class="fas fa-syringe"></i>
+                </div>
+                <h3>Insulin</h3>
+                <p>Diabetes Injection</p>
+                <div class="medicine-price">$25</div>
+                <button class="btn btn-primary full-width">
+                    <i class="fas fa-cart-plus"></i> Add to Cart
+                </button>
+            </div>
+
+            <div class="medicine-card">
+                <div class="medicine-icon">
+                    <i class="fas fa-tablets"></i>
+                </div>
+                <h3>Vitamin D</h3>
+                <p>Supplement Tablets</p>
+                <div class="medicine-price">$15</div>
+                <button class="btn btn-primary full-width">
+                    <i class="fas fa-cart-plus"></i> Add to Cart
+                </button>
+            </div>
+
+        </div>
+
+        <!-- Order Summary -->
+        <div class="order-summary">
+            <h3>Order Summary</h3>
+            <p>Total Items: 3</p>
+            <p>Total Price: $50</p>
+            <button class="btn btn-success full-width">
+                <i class="fas fa-truck"></i> Place Order
+            </button>
+        </div>
+
+    </div>
+</section>
+
+<script src="./js/main.js"></script>
+</body>
+</html>

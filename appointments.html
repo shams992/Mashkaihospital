@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Appointments - MediCare Hospital</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Same CSS -->
+    <link rel="stylesheet" href="./style.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+</head>
+<body class="light-theme">
+
+    <!-- Navbar (Same as index.html) -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <i class="fas fa-heartbeat"></i>
+                <span>MediCare</span>
+            </div>
+
+            <ul class="nav-menu">
+                <li><a href="./index.html" class="nav-link"><i class="fas fa-home"></i> Home</a></li>
+                <li><a href="./appointments.html" class="nav-link"><i class="fas fa-calendar-check"></i> Appointments</a></li>
+                <li><a href="./doctors.html" class="nav-link"><i class="fas fa-user-md"></i> Doctors</a></li>
+                <li><a href="./patients.html" class="nav-link"><i class="fas fa-users"></i> Patients</a></li>
+                <li><a href="./payments.html" class="nav-link"><i class="fas fa-credit-card"></i> Payments</a></li>
+                <li><a href="./register.html" class="nav-link"><i class="fas fa-user-plus"></i> Register</a></li>
+                <li><a href="./login.html" class="nav-link"><i class="fas fa-sign-in-alt"></i> Login</a></li>
+            </ul>
+
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="section" style="margin-top:120px;">
+        <div class="container">
+            <div class="section-header">
+                <h2>Appointment Management</h2>
+                <p>Book, View and Manage Doctor Appointments</p>
+            </div>
+
+            <!-- Appointment Form -->
+            <div class="booking-form">
+                <form>
+                    <div class="form-group">
+                        <label><i class="fas fa-user"></i> Patient Name</label>
+                        <input type="text" required>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label><i class="fas fa-calendar"></i> Date</label>
+                            <input type="date" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label><i class="fas fa-clock"></i> Time</label>
+                            <input type="time" required>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label><i class="fas fa-user-md"></i> Select Doctor</label>
+                        <select required>
+                            <option>Dr. Sarah Johnson</option>
+                            <option>Dr. Michael Brown</option>
+                            <option>Dr. Emily Davis</option>
+                        </select>
+                    </div>
+
+                    <button class="btn btn-primary full-width">
+                        Book Appointment
+                    </button>
+                </form>
+            </div>
+
+            <!-- Appointment Table -->
+            <div style="margin-top:50px;">
+                <h3>Today's Appointments</h3>
+
+                <table style="width:100%; margin-top:20px; background:white; border-radius:10px; overflow:hidden; box-shadow:var(--shadow);">
+                    <thead style="background:var(--primary-color); color:white;">
+                        <tr>
+                            <th style="padding:15px;">Patient</th>
+                            <th>Date</th>
+                            <th>Time</th>
+                            <th>Doctor</th>
+                            <th>Status</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr style="text-align:center;">
+                            <td style="padding:15px;">Ali Khan</td>
+                            <td>2026-03-02</td>
+                            <td>10:00 AM</td>
+                            <td>Dr. Sarah</td>
+                            <td style="color:green;">Confirmed</td>
+                        </tr>
+
+                        <tr style="text-align:center;">
+                            <td style="padding:15px;">Ahmed Raza</td>
+                            <td>2026-03-02</td>
+                            <td>11:30 AM</td>
+                            <td>Dr. Brown</td>
+                            <td style="color:red;">Pending</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+        </div>
+    </section>
+
+    <script src="./js/main.js"></script>
+</body>
+</html>
+
+
